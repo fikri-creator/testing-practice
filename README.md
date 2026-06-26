@@ -19,13 +19,13 @@ npm test
 
 ## Exercises
 
-| # | File | What it does |
-|---|------|--------------|
-| 1 | [`src/capitalize.js`](src/capitalize.js) | Uppercases the first character of a string |
-| 2 | [`src/reverseString.js`](src/reverseString.js) | Returns the input string reversed |
-| 3 | [`src/calculator.js`](src/calculator.js) | Object with `add`, `subtract`, `divide`, `multiply` |
-| 4 | [`src/caesarCipher.js`](src/caesarCipher.js) | Caesar-shift cipher, preserving case and punctuation |
-| 5 | [`src/analyzeArray.js`](src/analyzeArray.js) | `{ average, min, max, length }` for a number array |
+| #   | File                                           | What it does                                         |
+| --- | ---------------------------------------------- | ---------------------------------------------------- |
+| 1   | [`src/capitalize.js`](src/capitalize.js)       | Uppercases the first character of a string           |
+| 2   | [`src/reverseString.js`](src/reverseString.js) | Returns the input string reversed                    |
+| 3   | [`src/calculator.js`](src/calculator.js)       | Object with `add`, `subtract`, `divide`, `multiply`  |
+| 4   | [`src/caesarCipher.js`](src/caesarCipher.js)   | Caesar-shift cipher, preserving case and punctuation |
+| 5   | [`src/analyzeArray.js`](src/analyzeArray.js)   | `{ average, min, max, length }` for a number array   |
 
 ## Layout
 
